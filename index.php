@@ -56,11 +56,16 @@
     </p>
 
     <p>
-        Halaman ini dibuat sebagai contoh implementasi Version Control menggunakan Git.
-    </p>
+    Halaman ini dibuat sebagai contoh implementasi Version Control menggunakan Git.
+</p>
 
-    <a href="#" class="btn">Mulai</a>
+<p>
+    Fitur Login Sedang Dikembangkan.
+</p>
+
+<a href="#" class="btn">Mulai</a>
 </div>
+
 
 </body>
 </html>
